@@ -6,7 +6,7 @@ An electrical engineering student who passionate about gamedev embedded system a
 * 🌍  I'm based in Thailand
 * ✉️  You can contact me at [chonrapath2at@gmail.com](mailto:chonrapath2at@gmail.com)
 * 🚀  I'm currently working on [Jodwise](http://play.google.com/store/apps/details?id=com.jodwisegnx.app)
-* 🧠  I'm currently learning Embedded system
+* 🧠  I'm currently learning STM32 & PCBDesign
 
 
 <p align="left">
