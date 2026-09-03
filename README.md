@@ -8,6 +8,11 @@ An electrical engineering student who passionate about gamedev embedded system a
 * 🚀  I'm currently working on [Jodwise](http://play.google.com/store/apps/details?id=com.jodwisegnx.app)
 * 🧠  I'm currently learning STM32 & PCBDesign
 <br>
+
+## Mobile Application Development
+* Jodwise : https://play.google.com/store/apps/details?id=com.jodwisegnx.app
+
+## Game development
 * My Developed game : https://genexiz.itch.io/leukofightdemo
 * My Roblox Map : https://www.roblox.com/games/77069888373452/Normal-Obby
 
