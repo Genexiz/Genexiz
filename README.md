@@ -1,7 +1,7 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Chonrapat
 ==================================================================================================================================
 
-An electrical engineering student who passionate about gamedev embedded system and cybersecurity
+An electrical engineering student who passionate about gamedev Hardware Design and cybersecurity
 
 * 🌍  I'm based in Thailand
 * ✉️  You can contact me at [chonrapath2at@gmail.com](mailto:chonrapath2at@gmail.com)
