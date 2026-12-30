@@ -1,4 +1,4 @@
-<img width="197" height="398" alt="image" src="https://github.com/user-attachments/assets/76080e03-d5c7-470d-9fbd-44bd0a1ef4d8" />Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Chonrapat
+Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Chonrapat
 ==================================================================================================================================
 
 An electrical engineering student who passionate about PCB/Hardware Design, Embedded system and cybersecurity
